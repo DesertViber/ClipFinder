@@ -1,0 +1,14 @@
+.venv/
+.buildvenv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+installer/
+*.spec
+*.log
+.env
+Library/
+settings.json
+preview_*
+*.processing.*

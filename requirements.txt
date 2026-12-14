@@ -1,0 +1,8 @@
+requests
+feedparser
+PyAudioWPatch
+imageio-ffmpeg
+Send2Trash
+yt-dlp
+
+pygame>=2.6,<3

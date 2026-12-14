@@ -1,0 +1,15 @@
+ID,Test,Expected,Status
+01,Install on clean Windows without Python,Installer succeeds and shortcut launches,Pending
+02,Launch at 100 and 150 percent display scaling,Controls visible and usable,Pending
+03,News ticker speed pause and links,Speed persists and correct story opens,Pending
+04,All multimedia search and stop,Results arrive progressively and stop works,Pending
+05,Back and Forward,Results and selection restored,Pending
+06,Record browser audio as MP3,Playable genuine MP3 saved,Pending
+07,Record browser audio as WAV,Playable WAV saved,Pending
+08,Custom folder and Save As,Both formats available and correct destination,Pending
+09,Audio enhancement and trim,Preview and exports work and original unchanged,Pending
+10,Delete test recording,Confirmation and Recycle Bin behavior,Pending
+11,Search during recording,Recording continues uninterrupted,Pending
+12,Restart and upgrade,Settings and library retained,Pending
+13,Uninstall,Application removed and user data retained,Pending
+14,Jon independent usability test,Find record edit and export without assistance,Pending

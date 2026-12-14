@@ -1,0 +1,3 @@
+# Contributing and beta feedback
+
+Please report bugs through GitHub Issues with version, Windows version, steps, expected/actual results and sanitized logs. Do not upload private recordings, credentials, personal paths or sensitive source URLs. Use audio you own for reproducible examples. Check existing issues before opening another. Feature requests should describe the workflow and benefit. For code changes, discuss the proposed change first, keep changes focused and include test steps. Project licensing is pending; clarify contribution and redistribution permissions with the maintainer before submitting code.
